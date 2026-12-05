@@ -1,17 +1,10 @@
 # Mohamed Aziz Sghaier
 
-🎓 Étudiant en L3 Informatique — Université de Limoges  
-🔐 Pré-admis en Master Cybersécurité & Cybermenaces — CNAM Angers  
-🔍 En recherche d'alternance en Sécurité Informatique — Septembre 2026  
+🎓 Étudiant en M1 Informatique — Université de Limoges  
+🔐 Master Informatique graphique et conception
 📍 France
 
 ---
-
-## 🛡️ Compétences Sécurité
-- Cryptographie : César, Vigenère, XOR, AES-CBC, RSA, padding oracle
-- Sécurité Web : XSS, CSRF, SQL Injection, Path Traversal, CTF
-- Systèmes : Kali Linux, Ubuntu, Debian, Shell
-- Outils : OpenSSL, Git, Sockets Python
 
 ## 💻 Stack technique
 Python • Java • C/C++ • JavaScript • Flutter • PHP  
